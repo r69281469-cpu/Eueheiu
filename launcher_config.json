@@ -1,0 +1,49 @@
+{
+    "project_name":  "Svaga Rp",
+    "logo_url":  "https://6942f009858f5.xvest5.ru/brilliant-cdn/logo.png",
+    "background_url":  "",
+    "urls":  {
+                 "cdn":  "https://6942f009858f5.xvest5.ru/brilliant-cdn/",
+                 "donate":  "https://t.me/svagamobile",
+                 "forum":  "https://t.me/svagamobile",
+                 "support":  "https://t.me/svagamobile",
+                 "telegram":  "https://t.me/svagamobile",
+                 "vk":  "https://t.me/svagamobile",
+                 "discord":  "https://t.me/svagamobile",
+                 "privacy":  "https://t.me/svagamobile"
+             },
+    "servers":  [
+                    {
+                        "name":  "SVAGA RP | 777",
+                        "ip":  "185.137.93.28",
+                        "port":  4026,
+                        "x2":  false,
+                        "online":  67,
+                        "maxonline":  999
+                    }
+                ],
+    "news":  [
+                 {
+                     "title":  "ВЕЧЕР В ХАТУ ТЫ В SVAGA RP!",
+                     "image":  "",
+                     "text":  "ВЕЧЕР В ХАТУ ТЫ В SVAGA RP!",
+                     "date":  "2010-11-15"
+                 },
+                 {
+                     "title":  "SVAGA RP ЕБЁТ!",
+                     "image":  "",
+                     "text":  "",
+                     "date":  "2026-11-01"
+                 }
+             ],
+    "cache":  {
+                  "enabled":  true,
+                  "api_url":  "https://www.dropbox.com/scl/fi/1j6yprnebwj02fdgs3sod/api-summer-2026-10-31.json?rlkey=nos0n5hm5u54n6tj7kb4x4al1&st=4lmkngc9&dl=1",
+                  "files_url":  "https://www.dropbox.com/scl/fi/9d4esl6386y3olj7fkl5h/Brilliant.zip?rlkey=448tq3tjdgdnjmm4n8bzt1fig&st=7wwmyy9r&dl=1"
+              },
+    "version":  {
+                    "code":  612622272,
+                    "name":  "1.0.0",
+                    "apk_url":  ""
+                }
+}
